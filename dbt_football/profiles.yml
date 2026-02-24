@@ -1,0 +1,11 @@
+dbt_football:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: postgres
+      user: admin
+      pass: adminpass
+      port: 5432
+      dbname: football_db
+      schema: staging

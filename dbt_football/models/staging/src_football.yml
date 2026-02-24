@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw_api
+    database: football_db  # Numele bazei de date din Postgres
+    schema: premierleague            # Schema unde ai ingestat datele cu Python
+    tables:
+      - name: injuries

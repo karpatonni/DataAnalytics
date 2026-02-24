@@ -1,0 +1,4 @@
+                IDv3    IDv2
+Romania	 Liga I 283	7331
+ Romania	 Liga II 284	7500
+  Romania	 Cupa României 285	7481
